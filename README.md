@@ -26,6 +26,13 @@ webpki-roots = "1"
 To run the example, 
 1. run `main`
 2. set up `http_proxy`, `https_proxy`, `HTTP_PROXY`, `HTTPS_PROXY`
-3. Trust the custom CA, for example `curl --cacert /path_to/ca.pem https://www.example.com`
+   ```
+   export http_proxy="http://127.0.0.1:3124"
+   export https_proxy="http://127.0.0.1:3124"
+    
+   export HTTP_PROXY="http://127.0.0.1:3124"
+   export HTTPS_PROXY="http://127.0.0.1:3124"
+   ```
+4. Trust the custom CA, for example `curl --cacert /path_to/ca.pem https://www.example.com`
 
 For more details, please refer to my blog [Egress Proxy With Rust From Scratch]()
