@@ -35,4 +35,4 @@ To run the example,
    ```
 4. Trust the custom CA, for example `curl --cacert /path_to/ca.pem https://www.example.com`
 
-For more details, please refer to my blog [Egress Proxy With Rust From Scratch]()
+For more details, please refer to my blog [Egress Proxy With Rust From Scratch](https://medium.com/@itsuki.enjoy/egress-proxy-with-rust-from-scratch-forward-plain-to-tunnel-to-intercept-tls-2cfe958206a8)
